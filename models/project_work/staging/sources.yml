@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    database: limon-aka-luffy
+    schema: nyc_project_raw_data
+    tables:
+      - name: source_service_requests_dot
+        description: NYC 311 service requests assigned to DOT.
+      - name: raw_nyc_crashes_v2
+        description: Police-reported motor vehicle crashes from NYC Open Data.
